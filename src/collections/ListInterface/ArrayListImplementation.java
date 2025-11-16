@@ -1,8 +1,6 @@
 package collections.ListInterface;
 
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.List;
+import java.util.*;
 
 public class ArrayListImplementation {
     public static void main(String[] args) {
@@ -26,6 +24,7 @@ public class ArrayListImplementation {
 
         list.remove(2);
         list.add(1, 56);
+        list.remove(Integer.valueOf(5));
 
         list.set(0, 100);
 
@@ -33,8 +32,12 @@ public class ArrayListImplementation {
 
         List<Integer> list1 = new ArrayList<>(16);
 
-        List<Integer> list2 = Arrays.asList(10, 52, 60, 80);
-        List<Integer> integers = List.of(20, 30, 80);
+        List<Integer> list2 = Arrays.asList(10, 52, 60, 80); // Only Update is Allowed
+        List<Integer> integers = List.of(20, 30, 80); // Unmodifiable List
+
+        // Sorting
+        Collections.sort(list1);
+        list2.sort(null);
     }
 }
 
